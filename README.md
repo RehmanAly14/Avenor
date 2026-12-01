@@ -179,7 +179,7 @@ The [backend README](backend/README.md#environment-variables) has the full list.
 
 - [Backend README](backend/README.md): architecture, the full API reference, and design decisions
 - [AI layer](backend/src/ai/README.md): agents, tools, providers, and safety
-- [GitHub integration](backend/src/integrations/github/README.md): OAuth setup, webhooks, and the security model
+- [GitHub integration](backend/src/integrations/github/README.md): OAuth setup, webhooks,and the security model
 
 ## Known limitations
 
