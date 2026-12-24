@@ -181,7 +181,7 @@ The [backend README](backend/README.md#environment-variables) has the full list.
 - [AI layer](backend/src/ai/README.md): agents, tools, providers, and safety
 - [GitHub integration](backend/src/integrations/github/README.md): OAuth setup, webhooks,and the security model
 
-## Known limitations
+# Known limitations
 
 - Only PostgreSQL data sources are supported. MySQL is accepted by the schema but rejected at connection time.
 - Dropping a table from a source database does not remove its asset or lineage edges on the next sync.
